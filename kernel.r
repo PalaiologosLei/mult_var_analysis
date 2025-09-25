@@ -1,0 +1,6 @@
+library(ggplot2)
+library(boot)
+data(cd4, package = "boot")
+str(cd4)
+ggplot(cd4, aes(x = baseline, y = oneyear))
++ geom_point() + labs(x = "起始值", y = "一年后值")
